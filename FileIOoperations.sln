@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileIOoperations", "FileIOoperations.csproj", "{CC44D323-B535-85FB-0BC8-41BCEB529B21}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC44D323-B535-85FB-0BC8-41BCEB529B21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC44D323-B535-85FB-0BC8-41BCEB529B21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC44D323-B535-85FB-0BC8-41BCEB529B21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC44D323-B535-85FB-0BC8-41BCEB529B21}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B59F9CF0-39E0-47DE-A21A-9FBF2E430235}
+	EndGlobalSection
+EndGlobal
