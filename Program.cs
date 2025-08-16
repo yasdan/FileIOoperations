@@ -2,10 +2,30 @@
 using FileIOoperations;
 
 Console.WriteLine("Hello, World! Welcome to File I/ O Operations");
-string? filePath = "Book.txt";
+
+using (FileStream f = new FileStream("temp.bin", FileMode.Create))
+{
+    byte[] data = { 65, 66, 67 };
+    f.Write(data, 0, data.Length);
+}
+// read the file back
+using (FileStream f = new FileStream("temp.bin", FileMode.Open))
+{
+    byte[] data = new byte[f.Length];
+    f.Read(data, 0, data.Length);
+    Console.WriteLine($"Data from the file : {data}");
+    Console.WriteLine("Data read from file: " + BitConverter.ToString(data));
+    foreach (byte b in data)
+    {
+        Console.WriteLine($"Byte: {b} Character: {(char)b}");
+    }
+}
+
+
+//string? filePath = "Book.txt";
 //string? filePath = "myfile.txt";
 
- FileClassDemo(filePath);
+// FileClassDemo(filePath);
 
 //StreamClassesDemo(filePath);
 
@@ -27,7 +47,7 @@ static object FileClassDemo(string filePath)
         switch (choice)
         {
             case "1":
-                Book.AddBook(filePath);
+                    Book.AddBook(filePath);
                 break;
             case "2":
                 Book.ViewBooks(filePath);
